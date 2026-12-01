@@ -5,6 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/telegram-habit-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/telegram_habit_bot.zip)
 
 **Version:** 1.0.0  
+**Language:** JavaScript  
 `Telegram` `Bot` `JavaScript` `Node.js` `grammY` `Habits` `Streak` `Reminders` `Productivity`
 
 ## 🚀 Setup
