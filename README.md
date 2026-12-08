@@ -2,7 +2,7 @@
 
 > A Telegram bot for building habits: add yours with /newhabit (up to 10), /habits lists them with buttons that log today with one tap and track a streak for each, and /week shows the last 7 days as colored squares. A daily reminder lists the habits you have left at the time you choose (/remind 21:00), and /tz sets your timezone. Built with grammY.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/telegram-habit-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/telegram_habit_bot.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/telegram-habit-bot) · [⬇️ Download / تحميل](https://lnmxapp.com/files/telegram_habit_bot.zip)
 
 **Version:** 1.0.0  
 **Language:** JavaScript  
@@ -40,6 +40,6 @@ node index.js
 بوت تلجرام لبناء العادات: تضيف عاداتك بـ /newhabit (حتى 10)، و/habits يعرضها بأزرار تسجّل بضغطة إنجاز اليوم مع حساب السلسلة (Streak) لكل عادة، و/week يعرض آخر 7 أيام بمربعات ملونة. فيه تذكير يومي بالعادات الباقية بالوقت اللي تختاره (/remind 21:00) وتحدد توقيتك بـ /tz. مكتوب بمكتبة grammY.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/telegram-habit-bot/releases)
